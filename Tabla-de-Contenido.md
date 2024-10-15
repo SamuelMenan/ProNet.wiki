@@ -1,0 +1,11 @@
+# Tabla de Contenido
+1. [Introducción](#introducción)
+2. [Descripción](#descripción)
+3. [Requerimientos de Interfaces Externas](#requerimientos-de-interfaces-externas)
+4. [Funcionalidades](#funcionalidades)
+   - [Listado de Funcionalidades](#listado-de-funcionalidades)
+5. [Diagramas](#diagramas)
+   - [Diagrama de Contexto](#diagrama-de-contexto)
+   - [Diagrama de Clases](#diagrama-de-clases)
+6. [Lineamientos de Interfaces de Usuario](#lineamientos-de-interfaces-de-usuario)
+7. [Historias de Usuario](#historias-de-usuario)
