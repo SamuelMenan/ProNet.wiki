@@ -1,4 +1,3 @@
-# Tabla de Contenido
 1. [Introducción](#introducción)
 2. [Descripción](#descripción)
 3. [Requerimientos de Interfaces Externas](#requerimientos-de-interfaces-externas)
