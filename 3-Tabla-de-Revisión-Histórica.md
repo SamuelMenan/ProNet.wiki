@@ -1,4 +1,4 @@
-# Tabla de Revisión Histórica
+
 
 | Versión | Fecha         | Descripción de Cambios                     | Autor            |
 |---------|---------------|--------------------------------------------|------------------|
