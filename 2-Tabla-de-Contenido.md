@@ -1,4 +1,3 @@
-# Tabla de Contenido
 
 1. [Introducción](#introducción)
    - [Propósito](#propósito)
