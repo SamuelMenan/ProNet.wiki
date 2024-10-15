@@ -1,6 +1,6 @@
 # Tabla de Contenido
 
-1. **Introducción**
+1. **4 Introducción**
 
    1.1. Propósito  
    1.2. Convenciones del Documento  
@@ -9,7 +9,7 @@
        1.4.1. Requisitos Funcionales  
        1.4.2. Requisitos No Funcionales  
 
-2. **Descripción**
+2. **5 Descripción**
 
    2.1. Perspectiva del Producto  
    2.2. Funciones del Producto  
@@ -23,14 +23,14 @@
        - Supuestos  
        - Dependencias  
 
-3. **Requisitos de Interfaz Externa**
+3. **6 Requisitos de Interfaz Externa**
 
    3.1. Interfaces de Usuario  
    3.2. Interfaces de Hardware  
    3.3. Interfaces de Software  
    3.4. Interfaces de Comunicaciones  
 
-4. **Características del Sistema**
+4. **7 Características del Sistema**
 
    4.1. **HU-02 Registro de Usuario**
        4.1.1. Descripción y Prioridad  
