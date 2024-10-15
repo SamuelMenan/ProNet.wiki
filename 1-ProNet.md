@@ -6,6 +6,7 @@
 - Samuel Esteban Mena Pupiales  
 - Oskar Julián Ortiz Ortiz
 - Edison Andrés Chacua Quistial
+- Daniel Felipe Guevara Rodriguez
 
 **Fecha de Creación:** 1 de Octubre del 2024
 
@@ -20,8 +21,8 @@ Pronet es una red social profesional diseñada para conectar a usuarios, facilit
 
 ### **Contacto**
 - **Email:** 
-- samuel.menapupi@campus.edu.co
+- samuel.menapupi@campusucc.edu.co
 - oskar.ortiz@campusucc.edu.co
 - edison.chacuaq@campusucc.edu.co
-
+- daniel.guevararodr@campusucc.edu.co
 ---
