@@ -2,4 +2,5 @@
 
 | Versión | Fecha         | Descripción de Cambios                     | Autor            |
 |---------|---------------|--------------------------------------------|------------------|
-| 1.0     | 1 de Octubre  | Creación del documento inicial            | Samuel Mena      |
+| 1.0     | 13 de Octubre | Creación del documento inicial             | Samuel Mena      |
+| 1.0     | 22 de Octubre | Organización de carpetas y documentos      | Samuel Mena      |
