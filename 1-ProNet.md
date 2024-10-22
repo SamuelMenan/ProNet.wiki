@@ -1,4 +1,5 @@
-# **ProNet (Red Social Profesional)**
+<h1 align="center">ProNet (Red Social Profesional)</h1>
+
 
 
 **Versión:** 1.0  
