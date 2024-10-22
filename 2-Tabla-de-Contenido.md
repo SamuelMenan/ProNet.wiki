@@ -2,7 +2,7 @@
 - [1 ProNet](1-ProNet)
 - [3. Tabla de Revisión Histórica](3-Tabla-de-Revisión-Histórica)
 - [4. Introducción](4-Introducción)
-  - [1. Propósito](Introducción#propósito)
+  - [1. Propósito](4-Introducción#propósito)
   - [2. Convenciones del Documento](Introducción#convenciones-del-documento)
   - [3. Audiencia Destinada y Sugerencias de Lectura](Introducción#audiencia-destinada-y-sugerencias-de-lectura)
   - [4. Requisitos del Sistema](Introducción#requisitos-del-sistema)
