@@ -8,7 +8,7 @@
 
 <div align="center">
   <p><strong>Presentado por:</strong></p>
-  <ul>
+  <ul style="list-style-position: inside; padding: 0; margin: 0;">
     <li>-Samuel Esteban Mena Pupiales</li>
     <li>-Oskar Julián Ortiz Ortiz</li>
     <li>-Edison Andrés Chacua Quistial</li>
@@ -19,17 +19,22 @@
   <hr>
 </div>
 
-
+<div align="center">
 <h3><strong>Descripción del Proyecto</strong></h3>
 <p>Pronet es una red social profesional diseñada para conectar a usuarios, facilitar la creación de perfiles profesionales y promover oportunidades laborales.</p>
 
 <hr>
+</div>
 
+<div align="center">
 <h3><strong>Contacto</strong></h3>
-<ul>
+<ul style="list-style-position: inside; padding: 0; margin: 0;">
   <li><strong>Email:</strong></li>
-  <li>samuel.menapupi@campusucc.edu.co</li>
-  <li>oskar.ortiz@campusucc.edu.co</li>
-  <li>edison.chacuaq@campusucc.edu.co</li>
-  <li>daniel.guevararodr@campusucc.edu.co</li>
+  <li>-samuel.menapupi@campusucc.edu.co</li>
+  <li>-oskar.ortiz@campusucc.edu.co</li>
+  <li>-edison.chacuaq@campusucc.edu.co</li>
+  <li>-daniel.guevararodr@campusucc.edu.co</li>
 </ul>
+</div>
+
+<h4 align="center" ><strong>Organización:</strong> Universidad Cooperativa de Colombia Campus Pasto</h4>
