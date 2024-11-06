@@ -31,8 +31,8 @@ Para ofrecer una funcionalidad robusta, Pronet se integrará con varios componen
   - **Escalabilidad**: Manejar un gran número de usuarios y datos sin comprometer el rendimiento.
   - **Respaldo Automático**: Garantizar la recuperación de datos en caso de fallos.
 - **Tecnologías Usadas**:
-  - **Pythom**: Para manejar las operaciones del backend, asegurando un procesamiento rápido de las solicitudes y una arquitectura escalable.
-  - **Django**: Usado en el frontend para crear interfaces de usuario dinámicas y altamente responsivas.
+  - **Django**: Para manejar las operaciones del backend, asegurando un procesamiento rápido de las solicitudes y una arquitectura escalable.
+  - **Python**: Usado en el frontend para crear interfaces de usuario dinámicas y altamente responsivas.
 - **Integraciones Externas**:
   - **Autenticación**: A través de **OAuth 2.0** para permitir inicio de sesión con proveedores como Google o Facebook.
 - **Intercambio de Datos**:
